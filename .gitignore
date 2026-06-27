@@ -1,0 +1,48 @@
+# ---- Secrets (NEVER commit) ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---- Source novel + extracted data (not redistributed; copyright) ----
+*.epub
+*.zip
+output*/
+Summaries*/
+summaries/
+chapters*/
+*_json/
+orv_json/
+wheat*/
+newWheat*/
+_archive_runs/
+logs/
+*.log
+
+# ---- Vector / graph stores ----
+chroma_db/
+*.sqlite3
+*.sqlite
+
+# ---- Eval run artifacts (regenerated) ----
+eval/results/
+eval/scores/
+eval/gold/
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/

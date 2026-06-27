@@ -1,0 +1,4 @@
+{"id": "author-at-end", "q": "Who was the author of the original novel revealed at the end", "any_of": ["han sooyoung", "tls123"], "refuse": false}
+{"id": "story-to-save-kd", "q": "What story was needed to save kim dokja", "entities": ["kim dokja"], "any_of": ["han sooyoung", "new novel", "new story", "wrote", "rewr"], "refuse": false}
+{"id": "kd-younger-self", "q": "What happened to kim dokja's younger self", "entities": ["kim dokja"], "any_of": ["secretive plotter", "took", "taken away"], "refuse": false}
+{"id": "49-51-meaning", "q": "What does 49% and 51% mean in novel", "any_of": ["memories", "avatar", "sacrific", "retained"], "refuse": false}

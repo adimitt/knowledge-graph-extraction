@@ -1,0 +1,37 @@
+{"id": "kd-profile", "q": "Who is Kim Dokja?", "intent": "entity_profile", "entities": ["kim dokja"], "graph_nonempty": true, "any_of": ["sole reader", "reader of", "protagonist"], "refuse": false}
+{"id": "kd-scenarios", "q": "What scenarios has Kim Dokja cleared?", "intent": "event_history", "entities": ["kim dokja"], "graph_nonempty": true, "any_of": ["proof of value", "escape", "green zone", "meeting"], "refuse": false}
+{"id": "kd-coworker", "q": "Who is the co worker of Kim Dokja?", "entities": ["kim dokja"], "must_include": ["yoo sangah"], "refuse": false}
+{"id": "kd-yjh-rel", "q": "What is the relationship between Kim Dokja and Yoo Joonghyuk?", "intent": "relationship", "entities": ["kim dokja", "yoo joonghyuk"], "graph_nonempty": true, "any_of": ["hostile", "companion", "alliance", "tentative"], "refuse": false}
+{"id": "main-char", "q": "Who is the main character of the story?", "any_of": ["kim dokja"], "refuse": false}
+{"id": "sole-reader", "q": "Who was the sole reader of twsa", "any_of": ["kim dokja"], "refuse": false}
+{"id": "author", "q": "What is the name of novel's author", "must_include": ["tls123"], "refuse": false}
+{"id": "lila-chen", "q": "Who is lila chen", "entities": [], "graph_nonempty": false, "refuse": true}
+{"id": "dokha", "q": "Was dokha protecting his friends or helping them", "any_of": ["kim dokja", "helping", "protecting", "not answerable", "does not appear", "no mention"]}
+{"id": "jh-sponsor", "q": "Which sponsor was interested in jung heewon", "entities": ["jung heewon"], "any_of": ["judge of fire", "constellation", "sponsor", "no information", "does not"]}
+{"id": "fourth-wall", "q": "When does fourth wall first activate", "entities": ["fourth wall"], "graph_nonempty": true, "any_of": ["11", "eleven"], "refuse": false}
+{"id": "first-purchase", "q": "What was dokja's first purchase", "entities": ["kim dokja"], "graph_nonempty": true, "any_of": ["mucus", "stone hog", "hammer seahorse", "dokkaebi bag"], "refuse": false}
+{"id": "dokkaebi-role", "q": "What is the role of dokkaebi", "entities": ["dokkaebi"], "graph_nonempty": true, "any_of": ["scenario", "channel", "operator", "manager"], "refuse": false}
+{"id": "lee-hyunsung-help", "q": "What does lee hyunsung does in early part to help", "intent": "event_history", "entities": ["lee hyunsung"], "graph_nonempty": true, "any_of": ["door", "mountain", "shield", "block"], "refuse": false}
+{"id": "kings-road", "q": "King's road?", "graph_nonempty": true, "any_of": ["10 stations", "ten stations", "hidden scenario", "occupy"], "refuse": false}
+{"id": "ys-train", "q": "Who is yoo sangah and why was she in train", "entities": ["yoo sangah"], "any_of": ["coworker", "co-worker", "work"], "refuse": false}
+{"id": "text-after-novel", "q": "What is the text dokja got after finishing novel", "entities": ["kim dokja"], "any_of": ["three ways to survive", "ways of survival", "email", "attachment"], "refuse": false}
+{"id": "pro-gamer", "q": "Who is pro gamer?", "any_of": ["yoo joonghyuk"], "refuse": false}
+{"id": "yjh-skill-misspelled", "q": "What skill yoo jonghyoon had", "entities": ["yoo joonghyuk"], "graph_nonempty": true, "any_of": ["sage's eye", "lie detection", "breaking the sky"], "refuse": false}
+{"id": "yjh-life-misspelled", "q": "What is yoo jonghyoon's life was like before subway", "entities": ["yoo joonghyuk"], "refuse": true}
+{"id": "sages-eye", "q": "Sage's eye", "entities": ["sage's eye"], "graph_nonempty": true, "any_of": ["detection", "yoo joonghyuk"], "refuse": false}
+{"id": "kd-yjh-timeline", "q": "What is the sequence of events between Kim Dokja and Yoo Joonghyuk?", "intent": "thread_timeline", "entities": ["kim dokja", "yoo joonghyuk"], "graph_nonempty": true, "any_of": ["dongho bridge", "confront", "companion", "regressor"], "refuse": false}
+{"id": "spoiler-kd-ch10", "q": "What has Kim Dokja done up to chapter 10?", "chapter_max": 10, "entities": ["kim dokja"], "graph_nonempty": true, "refuse": false}
+{"id": "spoiler-rel-ch11", "q": "What is the relationship between Kim Dokja and Yoo Joonghyuk so far?", "chapter_max": 11, "entities": ["kim dokja", "yoo joonghyuk"], "refuse": false}
+{"id": "kd-killed", "q": "Who did Kim Dokja kill or defeat?", "intent": "event_history", "entities": ["kim dokja"], "graph_nonempty": true, "any_of": ["kim namwoon", "noslocke", "tentacio", "syswitz", "osteon"], "refuse": false}
+{"id": "yjh-defeated", "q": "Who has Yoo Joonghyuk defeated?", "entities": ["yoo joonghyuk"], "graph_nonempty": true, "any_of": ["kim dokja", "han sooyoung", "theatre master", "no. 1168"], "refuse": false}
+{"id": "ch551-fetch", "q": "What happened in chapter 551", "intent": "arc_scoped", "any_of": ["cloud system", "han sooyoung", "yoo joonghyuk", "dissolution", "subway", "novel"], "refuse": false}
+{"id": "kd-splits", "q": "Kim dokja splits himself?", "intent": "event_history", "entities": ["kim dokja"], "any_of": ["half", "reader", "character", "avatar", "memories", "49"], "refuse": false}
+{"id": "kd-why-stay", "q": "Why did kim dokja choose to stay at subway", "intent": "event_history", "entities": ["kim dokja"], "any_of": ["oldest dream", "avatar", "memories", "atonement", "world"], "refuse": false}
+{"id": "kd-yjh-enemies-allies", "q": "How did Kim Dokja and Yoo Joonghyuk go from enemies to allies?", "intent": "relationship", "entities": ["kim dokja", "yoo joonghyuk"], "graph_nonempty": true, "any_of": ["hostile", "alliance", "companion", "cooperat", "trust", "tentative"], "refuse": false}
+{"id": "kd-novel-reading", "q": "What novel was kim dokja reading?", "entities": ["kim dokja"], "any_of": ["ways of survival", "three ways", "survival", "twsa"], "refuse": false}
+{"id": "kd-escape-subway", "q": "How did kim dokja escape from subway?", "intent": "event_history", "entities": ["kim dokja"], "any_of": ["scenario", "dokkaebi", "disaster", "train", "escape", "bridge", "ichthyosaur"], "refuse": false}
+{"id": "fourth-wall-what", "q": "What is the Fourth Wall?", "entities": ["fourth wall"], "any_of": ["skill", "exclusive", "wall", "protect", "block", "emotion"], "refuse": false}
+{"id": "dokkaebi-died", "q": "Which dokkaebi died for kim dokja", "intent": "event_history", "any_of": ["dokkaebi king", "bihyung", "wall", "favour", "favor", "secretive plotter"], "refuse": false}
+{"id": "group-regression-save", "q": "Were they able to save kim dokja after group regression", "intent": "event_history", "entities": ["kim dokja"], "any_of": ["no", "not", "memories", "avatar", "could not", "unable"], "refuse": false}
+{"id": "kd-yjh-sequence", "q": "What is the sequence of events between Kim Dokja and Yoo Joonghyuk?", "intent": "thread_timeline", "entities": ["kim dokja", "yoo joonghyuk"], "any_of": ["river", "alliance", "hostile", "companion", "regress", "subway"], "refuse": false}
+{"id": "regressor-who", "q": "Who is the regressor?", "any_of": ["yoo joonghyuk"], "refuse": false}
